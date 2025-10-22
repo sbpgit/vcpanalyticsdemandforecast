@@ -285,7 +285,7 @@ sap.ui.define([
             });
             this.getView().setModel(configModel, "configModel");
             console.log("Empty config model created");
-
+            ///////////////changes
             // 3. Initialize empty models for other dependent dropdowns
             var emptyDependentModel = new JSONModel({
                 Products: [],
